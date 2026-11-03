@@ -18,12 +18,6 @@ const INFO = {
 			"Hey, I'm Akbar. Six years of building the unglamorous backend that keeps things moving: pickup routing that holds when a campaign day triples the traffic, marketplace syncs that can't drop an order, mobile apps shipped out of Jakarta, Singapore, and London. Now I'm at Juxta Labs building document AI for Indonesian institutions that can't afford a wrong answer. Mostly TypeScript, Go, and Python, plus a growing share of my time spent working out where AI agents earn their keep and where they don't.",
 	},
 
-	about: {
-		title: "About Me and My Job Experience",
-		description:
-			"I'm Akbar, a Senior Software Engineer, six years in. I started on the backend and never really left, though I'll go to whichever layer the problem is actually hiding in. I've worked in three-person teams in London and in companies big enough that shipping meant convincing four other teams first. Both taught me things. Somewhere in there I built social apps, marketplace integrations, and a logistics system that clears a million requests on a bad day. What I care about hasn't shifted much: code the next person can pick up without calling me, and software that still works six months after launch. These days that means Juxta Labs, building document AI for hospitals and health regulators, the kind of user who notices straight away when a model is confidently wrong.",
-	},
-
 	publicSites: [
 		{
 			title: "Playground",
@@ -221,86 +215,6 @@ const INFO = {
 			company: "Medilab",
 			skills: ['TypeScript', 'Node.js', 'React.js', 'PostgreSQL', 'HTML', 'CSS'],
 		},
-	],
-
-	jobExperience: [
-		{
-			title: "Juxta Labs",
-			description:
-				"Document AI for institutions that can't afford a wrong answer. A monitoring console for a live claim-coding pipeline, a finance and HR ERP shaped to match what hospitals have already run for a decade, and a hardened browser for regulated desktops. Most of the work is making a model's output into something a person will put their name on.",
-			logo: "juxtalabs_logo.jpeg",
-			linkText: "View Project",
-			link: "https://www.juxtalabs.io",
-			years: '2026 - Current',
-			role: 'Senior Software Engineer'
-		},
-
-		{
-			title: "Sicepat Ekspres Indonesia",
-			description:
-				"Led work on core logistics systems: high-volume data change requests, tuning Postgres for better throughput, and building responsive interfaces across the stack. Backend in Golang and TypeScript, frontend in PHP and React.",
-			logo: "sicepat_ekspres_indonesia_logo.jpeg",
-			linkText: "View Project",
-			link: "https://www.sicepat.com",
-			years: '2022 - 2026',
-			role: 'Senior Software Engineer'
-		},
-
-		{
-			title: "Hubbed",
-			description:
-				"Built the e-commerce and inventory platform that syncs with Shopee and Lazada in real time, so orders and stock stay consistent regardless of which marketplace the customer came from.",
-			logo: "hubbedinventory_logo.jpeg",
-			linkText: "View Project",
-			link: 'https://www.hubbed.co',
-			years: '2022 - 2022',
-			role: 'Full Stack Engineer'
-		},
-
-		{
-			title: "Gramedia",
-			description:
-				"Partnered with Gramedia to take their Grow With Kg website from idea to launch. Public site, internal CMS, and the infrastructure around both.",
-			logo: "gramedia_logo.jpeg",
-			linkText: "View Project",
-			link: 'https://www.gramedia.com',
-			years: '2022 - 2022',
-			role: 'Freelance'
-		},
-
-		{
-			title: "Valhalla Technologies",
-			description:
-				"Owned the backend lifecycle for a portfolio of apps (Tannoi, Fourz, Wrga) from concept through deployment. Secure REST APIs, clean front-end integration, and servers I trusted to stay quiet through the weekend.",
-			logo: "default_company_logo.png",
-			linkText: "View Project",
-			link: null,
-			years: '2020 - 2021',
-			role: 'Back End Developer'
-		},
-
-		{
-			title: "PT. Prima Indo Medilab",
-			description:
-				"Built and shipped the COVID-19 patient registration platform for a medical lab, end to end, with security tight enough for health data and a CMS simple enough for staff to run it themselves.",
-			logo: "medilab_logo.jpeg",
-			linkText: "View Project",
-			link: null,
-			years: '2020 - 2020',
-			role: 'Full Stack Engineer'
-		},
-
-		{
-			title: "Hacktiv8 Indonesia",
-			description:
-				"Completed Hacktiv8's intensive fullstack bootcamp. Shipped projects using React, Node, Express, and MongoDB, and came out the other end knowing this was the work I wanted to spend my career on.",
-			logo: "hacktiv8_logo.jpeg",
-			linkText: "View Project",
-			link: "https://www.hacktiv8.com",
-			years: '2019 - 2020',
-			role: 'Full Stack Javascript Developer'
-		},
-
 	],
 };
 

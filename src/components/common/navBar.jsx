@@ -4,7 +4,6 @@ import { Link, useLocation } from "react-router-dom";
 const links = [
 	["/", "Home"],
 	["/projects", "Projects"],
-	["/about", "About"],
 	["/contact", "Contact"],
 ];
 

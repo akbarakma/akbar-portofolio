@@ -648,7 +648,7 @@ a.project-wrap:hover .project-cta .arrow {
 }
 
 /* ============================================================
-   Page head (projects / about / contact)
+   Page head (projects / contact)
    ============================================================ */
 .page-head {
 	padding: 68px 0 40px;
@@ -709,174 +709,6 @@ a.project-wrap:hover .project-cta .arrow {
 	color: #fff;
 	border-color: var(--accent);
 	font-weight: 600;
-}
-
-/* ============================================================
-   Experience rows
-   ============================================================ */
-.exp-list {
-	display: flex;
-	flex-direction: column;
-}
-
-.exp-row {
-	display: grid;
-	grid-template-columns: 130px minmax(0, 1fr);
-	gap: 28px;
-	padding: 28px 0;
-	border-top: 1px solid var(--border);
-}
-
-.exp-when {
-	font-size: 12.5px;
-	color: var(--text-faint);
-	padding-top: 6px;
-}
-
-.exp-head {
-	display: flex;
-	align-items: center;
-	gap: 14px;
-	margin-bottom: 10px;
-}
-
-.exp-logo {
-	width: 42px;
-	height: 42px;
-	flex-shrink: 0;
-	object-fit: contain;
-	border-radius: 10px;
-	background: var(--bg-raised);
-	border: 1px solid var(--border);
-	padding: 4px;
-}
-
-.exp-company {
-	font-size: 18px;
-	font-weight: 700;
-	letter-spacing: -0.02em;
-}
-
-.exp-role {
-	display: block;
-	font-size: 12px;
-	font-weight: 600;
-	color: var(--accent);
-	margin-top: 2px;
-}
-
-.exp-desc {
-	font-size: 14.5px;
-	color: var(--text-secondary);
-	max-width: 68ch;
-	margin-bottom: 8px;
-}
-
-.exp-link {
-	font-size: 12.5px;
-	color: var(--text-faint);
-	transition: color 0.15s ease;
-}
-
-.exp-link:hover {
-	color: var(--accent);
-}
-
-/* ============================================================
-   About page
-   ============================================================ */
-.about-grid {
-	display: grid;
-	grid-template-columns: 320px minmax(0, 1fr);
-	gap: 44px;
-	padding-bottom: 48px;
-	align-items: stretch;
-}
-
-/* The portrait absorbs the leftover height so the last button on the left
-   bottoms out on the same line as the last card on the right. */
-.about-side {
-	display: flex;
-	flex-direction: column;
-	gap: 10px;
-}
-
-.about-portrait {
-	flex: 1;
-	min-height: 300px;
-	display: flex;
-}
-
-.about-portrait img {
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	object-position: 50% 18%;
-	border-radius: 14px;
-	border: 1px solid var(--border);
-	box-shadow: var(--shadow-sm);
-}
-
-.about-meta {
-	font-size: 12px;
-	color: var(--text-faint);
-	padding: 2px 2px 4px;
-}
-
-.about-actions {
-	display: flex;
-	flex-direction: column;
-	gap: 10px;
-}
-
-.about-lede {
-	font-size: 17px;
-	color: var(--text-secondary);
-	margin-bottom: 28px;
-}
-
-.about-facts {
-	display: flex;
-	flex-direction: column;
-	gap: 14px;
-}
-
-.fact {
-	display: grid;
-	grid-template-columns: 108px minmax(0, 1fr);
-	gap: 16px;
-	font-size: 14.5px;
-	padding: 16px 18px;
-	background: var(--bg-raised);
-	border: 1px solid var(--border);
-	border-left: 3px solid var(--fact-accent, var(--accent));
-	border-radius: 10px;
-	box-shadow: var(--shadow-sm);
-}
-
-.about-facts .fact:nth-child(1) {
-	--fact-accent: var(--accent);
-}
-.about-facts .fact:nth-child(2) {
-	--fact-accent: var(--accent-2);
-}
-.about-facts .fact:nth-child(3) {
-	--fact-accent: var(--accent-3);
-}
-
-.fact-label {
-	font-size: 11px;
-	font-weight: 600;
-	color: var(--fact-accent, var(--accent));
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	padding-top: 3px;
-}
-
-.fact a {
-	color: var(--accent);
-	font-weight: 600;
-	border-bottom: 1px solid currentColor;
 }
 
 /* ============================================================
@@ -1111,11 +943,6 @@ a.project-wrap:hover .project-cta .arrow {
 		gap: 40px;
 		padding: 64px 0 56px;
 	}
-
-	.about-grid {
-		grid-template-columns: 280px minmax(0, 1fr);
-		gap: 36px;
-	}
 }
 
 @media (max-width: 900px) {
@@ -1192,34 +1019,6 @@ a.project-wrap:hover .project-cta .arrow {
 
 	.header-cta {
 		display: none;
-	}
-}
-
-@media (max-width: 800px) {
-	.about-grid {
-		grid-template-columns: 1fr;
-		gap: 28px;
-	}
-
-	.about-side {
-		max-width: 420px;
-	}
-
-	.about-portrait {
-		min-height: 0;
-	}
-
-	.about-portrait img {
-		aspect-ratio: 1;
-		height: auto;
-	}
-
-	.about-actions {
-		flex-direction: row;
-	}
-
-	.about-actions .btn {
-		flex: 1;
 	}
 }
 
@@ -1340,16 +1139,6 @@ a.project-wrap:hover .project-cta .arrow {
 		padding: 40px 0 64px;
 	}
 
-	.exp-row {
-		grid-template-columns: 1fr;
-		gap: 10px;
-		padding: 22px 0;
-	}
-
-	.exp-when {
-		padding-top: 0;
-	}
-
 	.footer-inner {
 		padding: 24px 20px;
 		gap: 14px;
@@ -1371,11 +1160,6 @@ a.project-wrap:hover .project-cta .arrow {
 
 	.stat-strip {
 		grid-template-columns: 1fr 1fr;
-	}
-
-	.fact {
-		grid-template-columns: 1fr;
-		gap: 5px;
 	}
 
 	.footer-inner {
