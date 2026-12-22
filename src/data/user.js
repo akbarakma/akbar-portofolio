@@ -27,13 +27,6 @@ const INFO = {
 			tag: "Games & experiments",
 		},
 		{
-			title: "PromptLoom",
-			url: "https://prompt.akbarakma.com",
-			displayUrl: "prompt.akbarakma.com",
-			description: "Turn a rough idea into a clear prompt you can give to an AI agent.",
-			tag: "AI tool",
-		},
-		{
 			title: "URL Shortener",
 			url: "https://short.akbarakma.com",
 			displayUrl: "short.akbarakma.com",
@@ -59,7 +52,7 @@ const INFO = {
 	highlightProjects: [
 		"Markdown Viewer (Jakarta, Indonesia)",
 		"CucianSiap (Jakarta, Indonesia)",
-		"PromptLoom (Jakarta, Indonesia)",
+		"Hubbed (Singapore)",
 		"Pickup Request Service Sicepat (Jakarta, Indonesia)",
 		"Grow With Kg Website (Jakarta, Indonesia)",
 		"Tannoi Mobile App (London, UK)",
@@ -78,10 +71,10 @@ const INFO = {
 		{
 			title: "PromptLoom (Jakarta, Indonesia)",
 			description:
-				"Turn a rough idea into a clear prompt you can give to an AI agent. Built it to stop rewriting the same instructions over and over, and host it at prompt.akbarakma.com.",
+				"Turn a rough idea into a clear prompt you can give to an AI agent. Built it to stop rewriting the same instructions over and over. I hosted it on my own domain for a while and have since retired it.",
 			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
 			linkText: "View Project",
-			link: "https://prompt.akbarakma.com",
+			link: null,
 			company: "Personal Project",
 			skills: ['TypeScript', 'React.js', 'LLM', 'Prompt Engineering'],
 		},
